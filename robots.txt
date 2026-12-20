@@ -1,6 +1,33 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://seongnam.hprinter.co.kr/sitemap.xml
 
 #DaumWebMasterTool:fbacf8731d351d20d2cad48064343e0ff9e16c98b4e9ac98f0636ba4aed03750:NL+/hHI9BCi+CkEzk7qTug==
